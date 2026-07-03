@@ -1,15 +1,33 @@
 # 拾玖说跨境AI Amazon Tools
 
-公开发布的 Amazon 运营小工具集合。
+面向 Amazon 运营、Listing 上架、图片交付和跨境电商日常流程的小工具集合。
 
-## 图片批量命名工具
+这些工具的目标不是做复杂系统，而是把高频、容易出错、重复机械的运营动作做成可双击运行的小工具：少复制粘贴、少手工改名、少返工。
 
-| 工具 | 用途 | 下载目录 |
-| --- | --- | --- |
-| 亚马逊主图批量命名 v1.2 | 生成 `ASIN.MAIN.jpg`、`ASIN.PT01.jpg` 等主图文件名 | [tools/amazon-main-image-rename](tools/amazon-main-image-rename/) |
-| 亚马逊六面图批量命名 v1.2 | 生成 `ASIN.PS01.jpg`、`ASIN.PS02.jpg` 等六面图文件名 | [tools/amazon-sixside-image-rename](tools/amazon-sixside-image-rename/) |
+## 当前工具
 
-两个工具均为 Windows exe，双击运行，不需要安装 Python、Node，也不需要联网。
+| 工具 | 适用场景 | 解决的问题 | 下载目录 |
+| --- | --- | --- | --- |
+| 亚马逊主图批量命名 v1.2 | Listing 主图、附图、A+ 前的图片整理；设计师交付图批量改名；上传前统一文件名 | 按 Amazon 常用图片命名方式生成 `ASIN.MAIN.jpg`、`ASIN.PT01.jpg`、`ASIN.PT02.jpg`，避免手工逐张改名出错 | [tools/amazon-main-image-rename](tools/amazon-main-image-rename/) |
+| 亚马逊六面图批量命名 v1.2 | 包装六面图、产品六视图、质检/备案图片整理；需要按固定顺序提交的图片文件 | 从 `PS01` 开始连续编号，生成 `ASIN.PS01.jpg`、`ASIN.PS02.jpg`，并在数量不是 6 张时提醒 | [tools/amazon-sixside-image-rename](tools/amazon-sixside-image-rename/) |
+
+## 共同能力
+
+- Windows exe，复制到图片目录后双击运行。
+- 自动读取剪贴板中 `B0` 开头、总长度 10 位的 ASIN。
+- 按图片文件名自然排序批量处理。
+- 识别图片真实格式，输出统一为 `.jpg`。
+- 自动生成 `ASIN.zip`，压缩包内不包含文件夹。
+- 完成后可选择退出或撤回。
+- 撤回记录和备份文件统一放在图片目录下的 `temp` 文件夹。
+- 不需要联网，不需要安装 Python / Node，不需要 PowerShell 脚本权限。
+
+## 适合谁用
+
+- Amazon 运营：上传 Listing 图片前快速统一命名。
+- 设计师/美工：交付图片时按运营要求批量生成标准文件名。
+- 产品/供应链同事：整理包装六面图、备案图、质检图片。
+- 小团队负责人：把重复命名流程标准化，减少口头沟通和返工。
 
 ## 公众号
 
