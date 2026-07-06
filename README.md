@@ -8,8 +8,8 @@
 
 | 工具 | 适用场景 | 解决的问题 | 下载目录 |
 | --- | --- | --- | --- |
-| 亚马逊主图批量命名 v1.2 | Listing 主图、附图、A+ 前的图片整理；设计师交付图批量改名；上传前统一文件名 | 按 Amazon 常用图片命名方式生成 `ASIN.MAIN.jpg`、`ASIN.PT01.jpg`、`ASIN.PT02.jpg`，避免手工逐张改名出错 | [tools/amazon-main-image-rename](tools/amazon-main-image-rename/) |
-| 亚马逊六面图批量命名 v1.2 | 包装六面图、产品六视图、质检/备案图片整理；需要按固定顺序提交的图片文件 | 从 `PS01` 开始连续编号，生成 `ASIN.PS01.jpg`、`ASIN.PS02.jpg`，并在数量不是 6 张时提醒 | [tools/amazon-sixside-image-rename](tools/amazon-sixside-image-rename/) |
+| 亚马逊主图批量命名 v1.2 | Listing 主图、附图、A+ 前的图片整理；设计师交付图批量改名；上传前统一文件名 | 按 Amazon 常用图片命名方式生成 `ASIN.MAIN.jpg`、`ASIN.PT01.jpg`、`ASIN.PT02.jpg`，避免手工逐张改名出错 | [amazon-main-image-rename](amazon-main-image-rename/) |
+| 亚马逊六面图批量命名 v1.2 | 包装六面图、产品六视图、质检/备案图片整理；需要按固定顺序提交的图片文件 | 从 `PS01` 开始连续编号，生成 `ASIN.PS01.jpg`、`ASIN.PS02.jpg`，并在数量不是 6 张时提醒 | [amazon-sixside-image-rename](amazon-sixside-image-rename/) |
 
 ## 共同能力
 

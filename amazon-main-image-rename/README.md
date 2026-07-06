@@ -1,6 +1,6 @@
 # 拾玖说跨境AI - 亚马逊主图批量命名 v1.2
 
-![工具总览](assets/main-overview.png)
+![工具总览](overview.png)
 
 ## 这个工具用来做什么
 
@@ -24,7 +24,7 @@
 
 ## 命名规则
 
-![主图命名规则](assets/main-rule.png)
+![主图命名规则](rule.png)
 
 按图片目录中的文件名自然排序处理：
 
